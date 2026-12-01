@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Conseils — BrickRadar</title>
+  <meta name="description" content="Astuces pour acheter ses LEGO® moins cher : calculateur de prix par pièce, bonnes périodes, bons réflexes.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <span class="eyebrow">// conseils</span>
+  <h1 style="font-size:clamp(1.8rem,4vw,3rem)">Acheter <span class="grad">malin</span></h1>
+  <p class="lead">Un calculateur de prix par pièce et quelques réflexes pour ne plus jamais payer le prix fort.</p>
+
+  <section style="margin-top:44px">
+    <h2>Calculateur prix / pièce</h2>
+    <div class="panel" style="margin-top:22px">
+      <div class="calc">
+        <label>Prix du set (€)<input id="c-price" inputmode="decimal" value="129,99"></label>
+        <label>Nombre de pièces<input id="c-pcs" inputmode="numeric" value="1500"></label>
+        <div id="c-out" aria-live="polite"></div>
+      </div>
+      <p class="muted small-note" style="margin-top:12px">Repères indicatifs : en dessous de ~8 c€/pièce c'est très bon, autour de 10 c€ c'est courant. Les licences et les pièces spéciales coûtent souvent plus.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>6 réflexes à adopter</h2>
+    <div class="grid tips" style="margin-top:22px">
+      <div class="card tip"><h3>Compare toujours</h3><p>Un même set peut varier de plusieurs dizaines d'euros d'une boutique à l'autre le même jour.</p></div>
+      <div class="card tip"><h3>Vérifie le vendeur</h3><p>Sur les marketplaces, assure-toi que le vendeur est fiable et que le set est neuf et scellé.</p></div>
+      <div class="card tip"><h3>Compte les frais</h3><p>Ajoute la livraison au prix affiché, ou privilégie le retrait en magasin quand il est gratuit.</p></div>
+      <div class="card tip"><h3>Profite de la fidélité</h3><p>Points VIP LEGO, cagnottes d'enseignes et cashback peuvent s'additionner aux promos.</p></div>
+      <div class="card tip"><h3>Anticipe les retraits</h3><p>Un set bientôt retiré du catalogue voit souvent son prix remonter : achète avant la rupture.</p></div>
+      <div class="card tip"><h3>Surveille l'historique</h3><p>Un « −30 % » n'est un bon plan que si le prix de départ n'a pas été gonflé juste avant.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Les bons moments pour acheter</h2>
+    <div class="timeline" style="margin-top:22px">
+      <div><b>Black Friday &amp; Cyber Monday</b><p>Fin novembre : grosses remises chez les enseignes et sur les marketplaces.</p></div>
+      <div><b>Avant Noël</b><p>Opérations jouets des grandes surfaces, catalogues de fin d'année.</p></div>
+      <div><b>Soldes d'hiver et d'été</b><p>Remises sur les fins de séries et les stocks anciens.</p></div>
+      <div><b>French Days &amp; Prime Day</b><p>Événements ponctuels où les prix bougent beaucoup sur les marketplaces.</p></div>
+      <div><b>Opérations LEGO.com</b><p>Cadeaux à l'achat et points VIP doublés à certaines périodes.</p></div>
+    </div>
+    <p class="muted small-note" style="margin-top:6px">Les dates exactes changent chaque année : vérifie sur les sites des enseignes.</p>
+  </section>
+</main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script>initTips();</script>
+</body>
+</html>

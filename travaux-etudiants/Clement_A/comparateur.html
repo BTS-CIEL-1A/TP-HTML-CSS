@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comparateur — BrickRadar</title>
+  <meta name="description" content="Compare le prix de chaque set LEGO® Star Wars dans toutes les boutiques.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <span class="eyebrow">// comparateur</span>
+  <h1 style="font-size:clamp(1.8rem,4vw,3rem)">Trouve le <span class="grad">prix le plus bas</span> pour ta galaxie</h1>
+  <p class="lead">Clique sur un set pour voir toutes les offres classées. Ajoute des favoris avec le cœur ♡ (enregistrés dans ton navigateur).</p>
+
+  <div class="toolbar">
+    <input id="q" type="search" placeholder="Rechercher un set ou une référence…" aria-label="Rechercher">
+    <select id="theme" aria-label="Gamme"></select>
+    <select id="sort" aria-label="Trier par">
+      <option value="discount">Plus grosse remise</option>
+      <option value="price">Prix croissant</option>
+      <option value="priceDesc">Prix décroissant</option>
+      <option value="piece">Meilleur prix / pièce</option>
+      <option value="pieces">Plus de pièces</option>
+    </select>
+    <button id="favonly" class="toggle" type="button">♥ Favoris</button>
+    <span id="count"></span>
+  </div>
+
+  <div class="grid" id="grid"></div>
+</main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script>initCompare();</script>
+</body>
+</html>

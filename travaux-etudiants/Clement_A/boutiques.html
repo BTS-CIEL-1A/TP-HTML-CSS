@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boutiques — BrickRadar</title>
+  <meta name="description" content="Toutes les boutiques où acheter du LEGO® neuf ou d'occasion en France.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <span class="eyebrow">// boutiques</span>
+  <h1 style="font-size:clamp(1.8rem,4vw,3rem)">Où acheter ses <span class="grad">LEGO®</span> ?</h1>
+  <p class="lead">Les enseignes comparées sur le site, plus les outils et marchés d'occasion pour aller plus loin.</p>
+
+  <section style="margin-top:44px">
+    <h2>Neuf — boutiques comparées</h2>
+    <div class="grid" id="shops-new" style="margin-top:22px"></div>
+  </section>
+
+  <section>
+    <h2>Qui est le moins cher le plus souvent ?</h2>
+    <div class="panel" style="margin-top:22px">
+      <p class="muted" style="margin-bottom:10px">Nombre de sets où la boutique affiche le prix le plus bas (sur les données d'exemple).</p>
+      <div id="wins"></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Comparateurs, bons plans et occasion</h2>
+    <div class="grid" id="shops-extra" style="margin-top:22px"></div>
+  </section>
+</main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script>initShops();</script>
+</body>
+</html>

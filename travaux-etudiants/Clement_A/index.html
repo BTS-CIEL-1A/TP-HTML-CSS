@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BrickRadar — Prix LEGO® Star Wars</title>
+  <meta name="description" content="Compare les prix des sets LEGO® Star Wars dans toutes les boutiques et trouve le meilleur prix.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section class="hero" style="margin-top:0">
+    <span class="eyebrow">// scanner de prix LEGO® Star Wars</span>
+    <h1>Le <span class="grad">meilleur prix</span><br>pour chaque brique.</h1>
+    <p class="lead">Compare un même set Star Wars dans toutes les grandes boutiques, repère l'écart de prix et file directement sur l'offre la moins chère.</p>
+    <form id="hero-form" class="search-box" role="search">
+      <input id="hero-q" type="search" placeholder="Nom ou référence : 75192, AT-AT, R2-D2, casque…" aria-label="Rechercher un set">
+      <button class="btn" type="submit">Scanner →</button>
+    </form>
+    <div class="stats">
+      <div class="stat"><b id="stat-sets">–</b><span>sets suivis</span></div>
+      <div class="stat"><b id="stat-shops">–</b><span>boutiques comparées</span></div>
+      <div class="stat"><b id="stat-max">–</b><span>remise max. vs prix public</span></div>
+    </div>
+    <div class="brick-deco" aria-hidden="true"><i class="red"></i><i class="yel"></i><i class="blu"></i><i class="grn"></i><i class="org"></i></div>
+  </section>
+
+  <div class="ticker" aria-hidden="true"><div id="ticker-track"></div></div>
+
+  <section>
+    <div class="sec-head">
+      <div><span class="eyebrow">// top remises</span><h2>Les <span class="grad">bons plans</span> du moment</h2></div>
+      <a class="btn ghost" style="width:auto" href="comparateur.html">Voir tout le catalogue →</a>
+    </div>
+    <div class="grid" id="top-deals"></div>
+  </section>
+
+  <section>
+    <span class="eyebrow">// comment ça marche</span>
+    <h2>Trois étapes, <span class="grad">zéro prise de tête</span></h2>
+    <div class="grid tips" style="margin-top:26px">
+      <div class="card tip"><h3>Cherche ton set</h3><p>Par nom, thème ou numéro de référence à 4 ou 5 chiffres inscrit sur la boîte.</p></div>
+      <div class="card tip"><h3>Compare les offres</h3><p>Le tableau classe toutes les boutiques du moins cher au plus cher, avec l'écart en euros.</p></div>
+      <div class="card tip"><h3>Vérifie et achète</h3><p>Un clic ouvre la recherche du set chez le marchand pour confirmer le prix et le stock réels.</p></div>
+    </div>
+  </section>
+</main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script>initHome();</script>
+</body>
+</html>
